@@ -1,7 +1,11 @@
-https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u
-https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
-https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
-https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
-https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
-https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
-https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt
+# iptv-api 订阅源（带 UA）
+# 格式: URL UA="User-Agent"
+# m3u 源用播放器 UA，txt 源用浏览器 UA
+
+https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u UA="okhttp/3.12.0"
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u UA="okhttp/3.12.0"
+https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u UA="okhttp/3.12.0"
+https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u UA="okhttp/3.12.0"
+https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u UA="okhttp/3.12.0"
+https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt UA="Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/126.0.0.0 Mobile Safari/537.36"
+https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt UA="Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/126.0.0.0 Mobile Safari/537.36"
